@@ -3,7 +3,8 @@
   "version": "1.0.0",
   "description": "AI Powered Screenshot Tool",
   "main": "./out/main/index.js",
-  "author": "Jayesh Vachhani",
+  "author": "Datoway Technology",
+  "license": "MIT",
   "private": true,
   "build": {
     "appId": "com.screengenie.app",
