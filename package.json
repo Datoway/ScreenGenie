@@ -1,0 +1,75 @@
+{
+  "name": "screen-genie",
+  "version": "1.0.0",
+  "description": "AI Powered Screenshot Tool",
+  "main": "./out/main/index.js",
+  "author": "Jayesh Vachhani",
+  "private": true,
+  "build": {
+    "appId": "com.screengenie.app",
+    "productName": "Screen Genie",
+    "directories": {
+      "buildResources": "resources",
+      "output": "dist"
+    },
+    "files": [
+      "out/**/*"
+    ],
+    "extraResources": [
+      {
+        "from": "resources",
+        "to": ".",
+        "filter": [
+          "icon.png",
+          "icon.ico"
+        ]
+      }
+    ],
+    "win": {
+      "icon": "resources/icon.ico",
+      "target": [
+        "nsis",
+        "portable"
+      ]
+    },
+    "mac": {
+      "icon": "resources/icon.png"
+    },
+    "linux": {
+      "icon": "resources/icon.png"
+    }
+  },
+  "scripts": {
+    "dev": "electron-vite dev",
+    "build": "electron-vite build",
+    "build-win": "electron-vite build && electron-builder --win",
+    "preview": "electron-vite preview",
+    "typecheck": "vue-tsc --noEmit -p tsconfig.app.json --composite false",
+    "lint": "eslint .",
+    "format": "prettier --write \"src/**/*.{js,ts,vue,json,css,html}\" \"*.{js,ts,json}\""
+  },
+  "dependencies": {
+    "@electron-toolkit/utils": "^4.0.0",
+    "@openrouter/sdk": "^0.13.49",
+    "better-sqlite3": "^13.0.0",
+    "openai": "^6.47.0",
+    "vue": "^3.4.30"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@types/node": "^20.14.8",
+    "@vitejs/plugin-vue": "^6.0.8",
+    "electron": "^43.1.1",
+    "electron-builder": "^26.15.3",
+    "electron-vite": "^5.0.0",
+    "eslint": "^10.7.0",
+    "eslint-config-prettier": "^10.1.8",
+    "eslint-plugin-vue": "^10.9.2",
+    "globals": "^17.7.0",
+    "prettier": "^3.9.5",
+    "typescript": "^5.5.2",
+    "typescript-eslint": "^8.64.0",
+    "vite": "^7.3.6",
+    "vue-tsc": "^3.3.7"
+  }
+}

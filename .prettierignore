@@ -1,0 +1,7 @@
+node_modules/
+dist/
+out/
+.vscode/
+.gemini/
+package-lock.json
+tsconfig.node.tsbuildinfo
