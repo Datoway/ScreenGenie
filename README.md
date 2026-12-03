@@ -30,7 +30,7 @@ An Electron + Vue 3 desktop screenshot utility with region cropping, countdown t
 - **Desktop & Build:** Electron, `electron-vite`, `electron-builder`
 - **Frontend:** Vue 3, TypeScript, Vite
 - **Database & Storage:** `better-sqlite3`, Electron `safeStorage`
-- **AI Client:** `openai` SDK (configured for OpenRouter and OpenAI-compatible APIs)
+- **AI Client:** `openai` SDK (configured for OpenRouter and OpenAI-compatible APIs) Bring your own key (BYOK)
 
 ## Prerequisites
 
@@ -50,15 +50,15 @@ npm run dev
 
 ## Available Scripts
 
-| Command | Description |
-| --- | --- |
-| `npm run dev` | Run Electron + Vite in development mode with hot reload |
-| `npm run build` | Build main, preload, and renderer bundles into `out/` |
+| Command             | Description                                                                     |
+| ------------------- | ------------------------------------------------------------------------------- |
+| `npm run dev`       | Run Electron + Vite in development mode with hot reload                         |
+| `npm run build`     | Build main, preload, and renderer bundles into `out/`                           |
 | `npm run build-win` | Build bundles and package Windows NSIS installer + portable `.exe` into `dist/` |
-| `npm run preview` | Preview the built Electron app |
-| `npm run typecheck` | Run `vue-tsc` type checking |
-| `npm run lint` | Run ESLint across the project |
-| `npm run format` | Format source files with Prettier |
+| `npm run preview`   | Preview the built Electron app                                                  |
+| `npm run typecheck` | Run `vue-tsc` type checking                                                     |
+| `npm run lint`      | Run ESLint across the project                                                   |
+| `npm run format`    | Format source files with Prettier                                               |
 
 ## Packaging & Releases
 
@@ -69,6 +69,7 @@ npm run build-win
 ```
 
 Outputs are generated in `dist/`:
+
 - `Screen Genie Setup <version>.exe` (NSIS installer)
 - `Screen Genie <version>.exe` (portable executable)
 
@@ -85,12 +86,12 @@ The workflow in [`.github/workflows/release.yml`](.github/workflows/release.yml)
 
 ## Keyboard Shortcuts
 
-| Context | Shortcut | Action |
-| --- | --- | --- |
-| Global | `Ctrl+Alt+S` / `Cmd+Alt+S` | Show Screen Genie window |
-| Capture Overlay | `Enter` | Copy selected region to clipboard |
-| Capture Overlay | `Ctrl+S` / `Cmd+S` | Save selected region as PNG |
-| Capture Overlay | `Esc` | Close AI drawer (if open) or cancel overlay |
+| Context         | Shortcut                   | Action                                      |
+| --------------- | -------------------------- | ------------------------------------------- |
+| Global          | `Ctrl+Alt+S` / `Cmd+Alt+S` | Show Screen Genie window                    |
+| Capture Overlay | `Enter`                    | Copy selected region to clipboard           |
+| Capture Overlay | `Ctrl+S` / `Cmd+S`         | Save selected region as PNG                 |
+| Capture Overlay | `Esc`                      | Close AI drawer (if open) or cancel overlay |
 
 ## Project Structure
 
